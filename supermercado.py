@@ -72,7 +72,7 @@ for nome_cesta, dados in CESTAS.items():
 st.divider()
 st.header('Entrega e dados do cliente')
 
-bairro = st.selectbox('Bairro para entrega', list(FRETE_POR_BAIRRO.keys()))
+bairro = st.text_input('Bairro para entrega')
 frete = FRETE_POR_BAIRRO[bairro] if subtotal > 0 else 0.0
 total = subtotal + frete
 
